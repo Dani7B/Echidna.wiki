@@ -34,11 +34,11 @@ Utenti
 
 ## Esempi di query Q sull’intero dataset arricchito
 
-La lista completa degli user della community che abbiano nominato un altro brand di footwear (adidas, reebok, asics) nell’ultimo mese e che seguano almeno uno tra gli account @x @y @z.   
-La lista dei primi 100 user (per un criterio di centralità) che hanno fatto un checkin in un negozio nike e che risiedono a Roma.   
-La lista dei top 10 user per following dalla mia community, che seguano anche almeno un altro brand di footwear (adidas, reebok, asics) e che abbiano fatto un checkin o un tweet in Italia.   
-Lista di utenti che hanno citato un elenco di account [@x, @y] e che hanno scritto almeno N tweet in una zona specifica di Roma.   
-I top 10 utenti (filtrando solo i M, F o “persone”) che sono seguiti dai followers di @x. 
+* La lista completa degli user della community che abbiano nominato un altro brand di footwear (adidas, reebok, asics) nell’ultimo mese e che seguano almeno uno tra gli account @x @y @z.
+* La lista dei primi 100 user (per un criterio di centralità) che hanno fatto un checkin in un negozio nike e che risiedono a Roma.
+* La lista dei top 10 user per following dalla mia community, che seguano anche almeno un altro brand di footwear (adidas, reebok, asics) e che abbiano fatto un checkin o un tweet in Italia.
+* Lista di utenti che hanno citato un elenco di account [@x, @y] e che hanno scritto almeno N tweet in una zona specifica di Roma.
+* I top 10 utenti (filtrando solo i M, F o “persone”) che sono seguiti dai followers di @x. 
 
 
 ## Esempi di parametri delle query Q
