@@ -1,52 +1,52 @@
 # Community Mining
 
-## Descrizione
-Dato un dataset raw D che rappresenta una community di user di Twitter (costituito da una lista di utenti, relazioni following-follower, timeline degli utenti o stream generali), eseguire una serie di processi di arricchimento P(D) del dataset. Sul dataset risultante è possibile calcolare delle statistiche S e interrogare il dataset con query Q composte per ottenere viste di utenti (o tweets?) che rispondono ai criteri della query Q. 
+## Description
+Given a raw dataset D which represents a Twitter user community (composed of a user list, following-follower relationships, user timeline or general streams), execute an enrichment pipeline P(D) of the dataset. It's possible to compute statistics S on the resulting dataset and query it with composed queries Q to get user views (or tweets?) that meet the criteria of query Q.
 
 
-## Esempi di dataset raw D di input (Community C)
+## Examples of raw input datasets D (Community C)
 
-* I follower di @nike
-* I mentioner di @nike un un periodo di tempo
-* Gli interessati allo sport
-
-
-## Esempi di processi di arricchimento P(D)
-
-Contenuti
-* Checkin Foursquare
-* Presenza di concetti (ad es. un brand) nei Tweet
-* Presenza di concetti nel testo delle pagine linkate
-
-Utenti
-* Genere (M/F) degli autori dei Tweet
-* Tipo di utente: Persona/Altro
+* Followers of @nike
+* Mentioner of @nike in a time window
+* Users into sport
 
 
-## Esempi di statistiche S sulla community C
+## Examples of enrichment processes P(D)
 
-* Users più seguiti
-* Hashtags più utilizzati
-* Concetti (Brand) più citati
-* Distribuzione geografica dei tweet
-* Tweets con più retweets
+Contents
+* Foursquare checkins
+* Presence of concepts (e.g. a brand) in the tweets
+* Presence of concepts in the text of linked web pages
 
-
-## Esempi di query Q sull’intero dataset arricchito
-
-* La lista completa degli user della community che abbiano nominato un altro brand di footwear (adidas, reebok, asics) nell’ultimo mese e che seguano almeno uno tra gli account @x @y @z.
-* La lista dei primi 100 user (per un criterio di centralità) che hanno fatto un checkin in un negozio nike e che risiedono a Roma.
-* La lista dei top 10 user per following dalla mia community, che seguano anche almeno un altro brand di footwear (adidas, reebok, asics) e che abbiano fatto un checkin o un tweet in Italia.
-* Lista di utenti che hanno citato un elenco di account [@x, @y] e che hanno scritto almeno N tweet in una zona specifica di Roma.
-* I top 10 utenti (filtrando solo i M, F o “persone”) che sono seguiti dai followers di @x. 
+Users
+* Gender (M/F) of the tweets' authors
+* Kind of user: Person/Other
 
 
-## Esempi di parametri delle query Q
+## Example of statistics S on community C
 
-location del tweet / checkin (bounding box, ..)
-collezioni di account (musicisti, brand competitor)
-collezioni di concetti (brand group, genere musicale)
-features del profilo di un account (sesso, geo-location, interessi, abitudini di consumo, ..)
+* Most followed users
+* Most used hashtags
+* Most cited concepts (Brands)
+* Geographical distribution of tweets
+* Tweets with most retweets
+
+
+## Examples of query Q on the whole enriched dataset
+
+* The full list of community users that mentioned another footwear brand (Adidas, Reebok, Asics) in the last month and which follow at least one among accounts @x @y @z. 
+* The list of the first 100 users (based on a centrality concept) that checked into a Nike store and dwell in Rome.
+* The list of the top 10 users per following in my community, which follow at least another footwear brand (Adidas, Reebok, Asics) and checked in or tweeted from Italy.
+* The list of users who mentioned several accounts [@x, @y] and wrote at least N tweets from a specific area in Rome.
+* The top 10 users (filtering out M, F or "person" type of accounts) which are followed by the followers of @x.
+
+
+## Example of parameters for query Q
+
+tweet / checkin location (bounding box, ..)
+collection of accounts (musicians, brand competitor)
+collection of concepts (brand group, musical genre)
+account profile features (gender, geo-location, interests, consumer habits, ..)
 
 
 ## References
